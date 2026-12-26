@@ -1,0 +1,10 @@
+/home  /  301!
+/home/  /  301!
+/search/*  /  301!
+/feed/*  /  301!
+/wp-admin/*  /  301!
+# Netlify redirects for uaeapprovalhub.com
+# Preferred host is www. Netlify's domain settings already do this; the rule
+# is kept here so it survives any domain reconfiguration.
+https://uaeapprovalhub.com/*  https://www.uaeapprovalhub.com/:splat  301!
+http://uaeapprovalhub.com/*   https://www.uaeapprovalhub.com/:splat  301!
