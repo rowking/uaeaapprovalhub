@@ -1,0 +1,65 @@
+/* Site header — shared by every page (2026-10-29).
+   Full navigation from 1240px; below that a burger opens a slide-in menu. */
+.site-header{--hdr-gold:linear-gradient(112deg,#f8d568 0,#e4b63d 52%,#c9971a 100%);position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:clamp(10px,1.2vw,28px);min-height:72px;padding:10px clamp(16px,2.4vw,48px);border-bottom:1px solid rgba(232,198,107,.12);font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;transition:min-height .35s ease,box-shadow .35s ease}
+/* The blur lives on a pseudo-element so the fixed mobile menu is positioned against the viewport */
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(6,6,10,.72);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);transition:background-color .35s ease}
+.site-header.scrolled{min-height:62px;box-shadow:0 10px 30px -12px rgba(0,0,0,.75)}
+.site-header.scrolled::before{background:rgba(6,6,10,.94);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%)}
+.site-header a{text-decoration:none}
+
+.hdr-brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;min-width:0;color:#f4ecd8}
+.hdr-brand picture{display:contents}
+.hdr-brand img{width:48px;height:46px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 0 12px rgba(232,198,107,.4));transition:filter .35s ease,transform .35s ease}
+.hdr-brand:hover img{filter:drop-shadow(0 0 20px rgba(232,198,107,.7));transform:translateY(-1px) scale(1.03)}
+.hdr-brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.hdr-brand-name{white-space:nowrap;font-size:17px;font-weight:700;letter-spacing:.3px;color:#fff}
+.hdr-brand-tag{white-space:nowrap;margin-top:3px;font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#e8c66b}
+
+.hdr-nav{display:flex;align-items:center;gap:clamp(12px,1.2vw,26px);margin-left:auto}
+.hdr-nav>a:not(.hdr-cta){position:relative;padding:8px 0;white-space:nowrap;font-size:14px;font-weight:500;letter-spacing:.2px;color:#f4ecd8;transition:color .25s ease}
+.hdr-nav>a:not(.hdr-cta)::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:var(--hdr-gold);transform:scaleX(0);transform-origin:left center;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.hdr-nav>a:not(.hdr-cta):hover,.hdr-nav>a:not(.hdr-cta):focus-visible,.hdr-nav>a[aria-current="page"]{color:#e8c66b}
+.hdr-nav>a:not(.hdr-cta):hover::after,.hdr-nav>a:not(.hdr-cta):focus-visible::after,.hdr-nav>a[aria-current="page"]::after{transform:scaleX(1)}
+.site-header a:focus-visible,.site-header button:focus-visible{outline:2px solid #f8d568;outline-offset:4px;border-radius:6px}
+.hdr-nav .hdr-cta,.hdr-nav .hdr-menu-call{display:none}
+
+.hdr-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.hdr-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;padding:0 20px 0 22px;border-radius:999px;background:var(--hdr-gold);color:#14110a!important;font-size:14.5px;font-weight:700;letter-spacing:.2px;line-height:1;white-space:nowrap;flex:0 0 auto;box-shadow:0 4px 14px -4px rgba(201,151,26,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s ease,filter .3s ease}
+.hdr-cta svg{flex:0 0 auto;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.hdr-cta:hover{transform:translateY(-1px);filter:brightness(1.06);box-shadow:0 0 0 1px rgba(248,213,104,.35),0 8px 28px -6px rgba(232,198,107,.65),inset 0 1px 0 rgba(255,255,255,.4)}
+.hdr-cta:hover svg,.hdr-cta:focus-visible svg{transform:translateX(4px)}
+.hdr-cta:active{transform:translateY(0) scale(.98)}
+.site-header .hdr-cta:focus-visible{border-radius:999px}
+.hdr-call{display:inline-grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border-radius:50%;border:1px solid rgba(232,198,107,.35);color:#e8c66b;background:rgba(232,198,107,.06);transition:background .3s ease,color .3s ease,box-shadow .3s ease,transform .3s ease}
+.hdr-call:hover{background:var(--hdr-gold);color:#14110a;border-color:transparent;box-shadow:0 6px 20px -6px rgba(232,198,107,.6);transform:translateY(-1px)}
+.site-header .hdr-call:focus-visible{border-radius:50%}
+
+.hdr-burger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;flex:0 0 44px;padding:0;border:1px solid rgba(232,198,107,.25);border-radius:12px;background:rgba(255,255,255,.03);cursor:pointer;position:relative;z-index:2}
+.hdr-burger span{display:block;width:22px;height:2px;border-radius:2px;background:#e8c66b;transition:transform .3s ease,opacity .3s ease}
+.hdr-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hdr-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.hdr-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media (max-width:1239.98px){
+  .hdr-burger{display:flex}
+  .hdr-call{display:none}
+  .hdr-actions{margin-left:auto}
+  .hdr-nav{position:fixed;top:0;right:0;bottom:0;z-index:1;width:min(340px,86vw);margin:0;flex-direction:column;align-items:stretch;gap:2px;padding:92px 24px 28px;overflow-y:auto;overscroll-behavior:contain;background:rgba(8,8,13,.98);border-left:1px solid rgba(232,198,107,.22);box-shadow:none;transform:translateX(100%);visibility:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s linear .4s,box-shadow .4s ease}
+  .hdr-nav.open{transform:none;visibility:visible;box-shadow:0 0 0 100vmax rgba(0,0,0,.55);transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s,box-shadow .4s ease}
+  .hdr-nav>a:not(.hdr-cta){padding:12px 2px;font-size:16px;border-bottom:1px solid rgba(232,198,107,.08)}
+  .hdr-nav>a:not(.hdr-cta)::after{bottom:6px;right:auto;width:48px}
+  .hdr-nav .hdr-cta{display:inline-flex;margin-top:22px;height:48px}
+  .hdr-nav .hdr-menu-call{display:block;margin-top:14px;text-align:center;font-size:14px;color:#e8c66b;padding:8px 0}
+}
+@media (max-width:639.98px){
+  .site-header{min-height:64px}
+  .hdr-actions>.hdr-cta{display:none}
+  .hdr-brand{gap:9px}
+  .hdr-brand img{width:44px;height:42px}
+  .hdr-brand-name{font-size:16px}
+  .hdr-brand-tag{font-size:9px;letter-spacing:.16em}
+}
+@media (prefers-reduced-motion:reduce){
+  .site-header,.site-header *,.site-header::before{transition:none!important}
+}
+@media print{.site-header{position:static}.hdr-nav,.hdr-actions{display:none}}

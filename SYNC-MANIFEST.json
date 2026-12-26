@@ -1,0 +1,511 @@
+{
+ "source": "https://www.uaeapprovalhub.com",
+ "crawled": "2026-12-26",
+ "netlify_reported_files": 147,
+ "netlify_reported_functions": 1,
+ "discovered_files": 100,
+ "text_files_pushed": 41,
+ "binary_files_not_pushed": 59,
+ "files": [
+  {
+   "path": "assets/apple-touch-icon.png",
+   "bytes": 18032,
+   "sha256": "ba2f2e1031837d462b92b013a5067ea72cb2974c7ce27b3e472f42e9e214a958"
+  },
+  {
+   "path": "assets/authority-dcd.png",
+   "bytes": 14527,
+   "sha256": "84630dccb85e1b7ed2f324921c3eaf9577e9d5efe418971c3b0417575c7fcd14"
+  },
+  {
+   "path": "assets/authority-dda.webp",
+   "bytes": 12498,
+   "sha256": "da1159d39884340457a084acb9fa6410e4d710e1a6f76c5a9e98186f382bbf84"
+  },
+  {
+   "path": "assets/authority-dewa.webp",
+   "bytes": 17474,
+   "sha256": "2c925d55b5dd7cd7058c297c40fe3add0280dcb83f2989fc9b6161799409833b"
+  },
+  {
+   "path": "assets/authority-dubai-municipality.webp",
+   "bytes": 6660,
+   "sha256": "3826e964f077bad6ddcf27901d30cc6f5b2ef1fe1b2fc008e95f538bba7a98a4"
+  },
+  {
+   "path": "assets/authority-rta.webp",
+   "bytes": 4820,
+   "sha256": "6bb9d23f872ba6d77a39dc9c21ac9801d32830104e04f5c16d8e1c2bfc711ea5"
+  },
+  {
+   "path": "assets/authority-trakhees.webp",
+   "bytes": 9866,
+   "sha256": "8acfbcc2180e9faee1e3fb81c921b53b2ef37ee15b969f7225fcba54bd16d9a8"
+  },
+  {
+   "path": "assets/consent.js",
+   "bytes": 4055,
+   "sha256": "ca14811ab2ff68724f085e166258826bf9c5c8e8c9b962f961a0d8ae4031fda7"
+  },
+  {
+   "path": "assets/dewa-approval-services/project-db-panel.webp",
+   "bytes": 17874,
+   "sha256": "08210a158cd3d849e557ba38e877a31123854bc85c31c1a3aab0ba5f2b330abe"
+  },
+  {
+   "path": "assets/dewa-approval-services/project-meters-bank.webp",
+   "bytes": 29752,
+   "sha256": "fd9e3f2eef514fb6ece149bba32797356dac7119f3180c021c3f95d2046db4d0"
+  },
+  {
+   "path": "assets/favicon-16.png",
+   "bytes": 827,
+   "sha256": "14f5857d8b8fd728004405c0d87538fdc4dc840b32c8da8e4e06d956110e6349"
+  },
+  {
+   "path": "assets/favicon-192.png",
+   "bytes": 27391,
+   "sha256": "cd2d994846b210ed8631cc76d6718a1cea52dd1079b6e6266e17cb5bedb55456"
+  },
+  {
+   "path": "assets/favicon-32.png",
+   "bytes": 2193,
+   "sha256": "bfb2c4fabb25e3a84c2255438410cfa24975637b0395c791b29b81fbf343cd0f"
+  },
+  {
+   "path": "assets/favicon-48.png",
+   "bytes": 3947,
+   "sha256": "320560a2492d1ade57d2f97d2959bcbda8f5819e4648ce35e2eec69bcc65f169"
+  },
+  {
+   "path": "assets/favicon-512.png",
+   "bytes": 95352,
+   "sha256": "b0421520d291ebe2f23e79ae8dddf0a4d577bc15b13a3254a19adf6d58601f5f"
+  },
+  {
+   "path": "assets/favicon-96.png",
+   "bytes": 10605,
+   "sha256": "37c524f1764db850bbaa177232766905f9c56fe45065f4704636c5ea0f71de6f"
+  },
+  {
+   "path": "assets/favicon.ico",
+   "bytes": 13178,
+   "sha256": "e0a2350066bc734753c6a6a368ca872696d83344390f9b022f44a964dad84ddc"
+  },
+  {
+   "path": "assets/header.css",
+   "bytes": 6489,
+   "sha256": "9cf3543ec44c74394cba3a92f9d549a362cdb11d47c8bde516923c85b8e7127c"
+  },
+  {
+   "path": "assets/header.js",
+   "bytes": 2195,
+   "sha256": "9b2d615aeccba5836f47c978572492ac0fc5e63ff4e5672de8707de036378e44"
+  },
+  {
+   "path": "assets/hero-dubai-skyline-1024.webp",
+   "bytes": 73590,
+   "sha256": "3a2fcb4d15fab9149c474dfe32bc81c4a81b37c007a40475ac032b45d47cda6d"
+  },
+  {
+   "path": "assets/hero-dubai-skyline.webp",
+   "bytes": 197128,
+   "sha256": "73d2a7f02fa035eb2bdde338c5cc292c274d8ff36bc73ccb38f63e78d97e0ea8"
+  },
+  {
+   "path": "assets/lead-tracking.js",
+   "bytes": 1561,
+   "sha256": "c9222cee05d5bda52894e5f5a275088400c701ed3a23e8df92cdc50bbfd38432"
+  },
+  {
+   "path": "assets/megavolt-logo-96.webp",
+   "bytes": 6446,
+   "sha256": "f686bf8329ff8a8800af1dbe12cbf52d464f31cb96c793c27eb7ad9710dad1e0"
+  },
+  {
+   "path": "assets/megavolt-logo.png",
+   "bytes": 46782,
+   "sha256": "f899b5c1ce80a2c1c3344fff2ea08852bc3dfff4e9e2ae7fe582c96d18111b93"
+  },
+  {
+   "path": "assets/megavolt-technicians-illustration.webp",
+   "bytes": 28288,
+   "sha256": "39e3ead31d333e543e3eaedeb4c6002b53682603b0bef782783035d58d9d924d"
+  },
+  {
+   "path": "assets/motion.js",
+   "bytes": 1666,
+   "sha256": "cf8c4a03ed8570a78ad90104fcd27a5f61be5e372bf3c451344f3411298dbd49"
+  },
+  {
+   "path": "assets/project-al-barsha-office.webp",
+   "bytes": 15282,
+   "sha256": "46974904a6d3dbca85001cd44cf398de5ab115b3ff37ab3dc3b94bb20721589f"
+  },
+  {
+   "path": "assets/project-al-quoz-warehouse.webp",
+   "bytes": 30328,
+   "sha256": "4c043c59974bb18cec55b8f1553f687dd6034dae268008437314066d09ab733d"
+  },
+  {
+   "path": "assets/project-db-panel.jpeg",
+   "bytes": 46002,
+   "sha256": "6bc1e49ae0ba055e181357dcc49750132667b03de54f94e198d33fc6519a7e19"
+  },
+  {
+   "path": "assets/project-db-panel.webp",
+   "bytes": 29006,
+   "sha256": "269c3e98b7b849e6e318c49cc8c0d939e6059acdf5203bcbca9f9f99bf675b48"
+  },
+  {
+   "path": "assets/project-dip-bateel-factory.webp",
+   "bytes": 19030,
+   "sha256": "69544866c3ce9ed4bdceab5e7043dfcbdf4ea6c44991c15248c526394a599691"
+  },
+  {
+   "path": "assets/project-dubai-hills-bega-office.webp",
+   "bytes": 22446,
+   "sha256": "17bdd15a79e2c4758e91151bbb67a133e6c525f81049283614d2c2aedb35a98f"
+  },
+  {
+   "path": "assets/project-electrical-panel.png",
+   "bytes": 1043677,
+   "sha256": "d04abcc3342c8ba711b8d546c866dd977d438a7fc3a0a166e78d37736221bbfc"
+  },
+  {
+   "path": "assets/project-electrical-panel.webp",
+   "bytes": 103112,
+   "sha256": "9e915a184d30239e60ca7b2f1591e3630afbd3c1bea34941ed5609a8250ef9be"
+  },
+  {
+   "path": "assets/project-elster-meters.jpeg",
+   "bytes": 100469,
+   "sha256": "c384e6ba63b54223a0cec7340d745a1a7a7ff5c917c745da39ea021ecff782a9"
+  },
+  {
+   "path": "assets/project-elster-meters.webp",
+   "bytes": 75228,
+   "sha256": "fed78dd4b936237f73f123f95e1f4cb599262aaf17fc1e8e79589bdde2bc3e61"
+  },
+  {
+   "path": "assets/project-jafza-warehouses.webp",
+   "bytes": 18568,
+   "sha256": "0189a1bf8732bf32c895c92305dd5d2a79067922e68a38efbc1c085a81c00b25"
+  },
+  {
+   "path": "assets/project-jlt-residential.webp",
+   "bytes": 21840,
+   "sha256": "6ecbf8109ed9454faac048cdef769893204758ed546849b0e02fd667d9fd4e62"
+  },
+  {
+   "path": "assets/project-landis-meter.jpeg",
+   "bytes": 68667,
+   "sha256": "d0b7e908b059e9c1de101e351d7e25737b9f06ffd7fd9452b4f5e93b6d47cb1b"
+  },
+  {
+   "path": "assets/project-landis-meter.webp",
+   "bytes": 53422,
+   "sha256": "2e0a26f93fa0c9174df11cc8618d089e2902faeee7b6588d948a190bef962e3e"
+  },
+  {
+   "path": "assets/project-liwan-shop-2.webp",
+   "bytes": 21914,
+   "sha256": "c831ffe43bd2e374f40abf454524c73875ce951ff41557641d2eef271c7ddec7"
+  },
+  {
+   "path": "assets/project-mcb-panel.jpeg",
+   "bytes": 90704,
+   "sha256": "247d954481030a50065e0ca8e6312b7a7557a84e7bbf4cc9153b9a171514a207"
+  },
+  {
+   "path": "assets/project-mcb-panel.webp",
+   "bytes": 71648,
+   "sha256": "c6fb3a3cf20a173db1192910999f2636f5e52f467a16d83079a379a8039c1ddf"
+  },
+  {
+   "path": "assets/project-meters-bank.jpeg",
+   "bytes": 90053,
+   "sha256": "410e302c32ec836cbccb3f964e9f1df13ae3a875497e73843f3cc98a7ddbc173"
+  },
+  {
+   "path": "assets/project-meters-bank.webp",
+   "bytes": 67722,
+   "sha256": "c6022e482cce9f25d925baf32b0bab00dfc35f444dbdc15a56d271272067de7b"
+  },
+  {
+   "path": "assets/project-oud-metha-office.webp",
+   "bytes": 13612,
+   "sha256": "c2ae1e85f22dde786a573cc91579aaa458a1fdcbdedc539886d5cd7d5e7d3b25"
+  },
+  {
+   "path": "assets/project-panel-board.jpeg",
+   "bytes": 280036,
+   "sha256": "73970727d6911c569e9bdfb1325187824ccf2fd34177507afd69d4c23e8b8c8d"
+  },
+  {
+   "path": "assets/project-panel-board.webp",
+   "bytes": 129024,
+   "sha256": "2fd18ce31cedd83e6f3319ba6cd84e0065f800e6ba9bad496c9014a8f04a7ea1"
+  },
+  {
+   "path": "assets/project-sahara-centre-ev.webp",
+   "bytes": 29104,
+   "sha256": "fcf6e9a7a4b14919fbd4d87d546f85a1c8f30ef0e7dd8dd50836a6a105a6eb96"
+  },
+  {
+   "path": "assets/project-submeter.jpg",
+   "bytes": 157058,
+   "sha256": "044352366f0b882a1fd3e332b602c80c0cdd9579a22ee2673ffcb3a8024cb322"
+  },
+  {
+   "path": "assets/project-submeter.webp",
+   "bytes": 62342,
+   "sha256": "8fad031faac646ee602ad966de8b0e12ceb75e310415d40d96569f8094888894"
+  },
+  {
+   "path": "assets/project-valves.jpg",
+   "bytes": 243738,
+   "sha256": "811e3b6a852c711b7c31859e7e5f3b8758df5a6d52fc24a8eb1b2e9729e1855c"
+  },
+  {
+   "path": "assets/project-valves.webp",
+   "bytes": 59716,
+   "sha256": "bf2624e7ba44616049abbadf386058a4ae2146bcb7d4ba1927cb70973e75a391"
+  },
+  {
+   "path": "assets/project-water-meters.jpeg",
+   "bytes": 55363,
+   "sha256": "dc2a2a2fc43a4db19b09440b9de8dc146af1c69d181427ffd01d11e1fe45ff8a"
+  },
+  {
+   "path": "assets/project-water-meters.webp",
+   "bytes": 36116,
+   "sha256": "aa0d42671995fd2bd29c56b7efa6bf81f13d5d8f90f425d091bb1142b5ad3a08"
+  },
+  {
+   "path": "assets/service.css",
+   "bytes": 8759,
+   "sha256": "15481b77dfc3bad13c3081e9cf742c2298637bf4d3640cd1571c8ff731193cda"
+  },
+  {
+   "path": "assets/site-forms.js",
+   "bytes": 830,
+   "sha256": "32a7081da450030d085a72ea8be4c1ee786e184c6572f7c09b295229268ea458"
+  },
+  {
+   "path": "assets/stock-dubai-construction-approvals.webp",
+   "bytes": 112896,
+   "sha256": "0146d834fc43edd0cc3dd638936c00d1e16dbe8735d877f9282ad34e95bc6112"
+  },
+  {
+   "path": "assets/stock-electrical-distribution-board.webp",
+   "bytes": 43648,
+   "sha256": "ce785f692775b2fab2465b1d27ace1382532da634eb92c1b4755a8fa61a1bc10"
+  },
+  {
+   "path": "assets/stock-ev-charger-car.webp",
+   "bytes": 14770,
+   "sha256": "01a3652c564850eeb43e53be1147b7c65b46b9a5bbcc2dde4a145b9594f42b05"
+  },
+  {
+   "path": "assets/stock-mep-design-drawings.webp",
+   "bytes": 22436,
+   "sha256": "ceefbb9da7e67bae43fbe2dbb43bb033e720e7672fb0bdc2a3860e7c0a812326"
+  },
+  {
+   "path": "assets/stock-modern-offices.webp",
+   "bytes": 19362,
+   "sha256": "4dd07c60b5e92515a7c8b6e24b87b82bddae250af72af2ad16589d8d822a0c49"
+  },
+  {
+   "path": "assets/stock-office-fit-out-interior.webp",
+   "bytes": 36808,
+   "sha256": "9372756995c43dcb0c0580fb6841ae5cdc59c21642070996dade3c2b31e9864c"
+  },
+  {
+   "path": "assets/stock-public-building.webp",
+   "bytes": 22716,
+   "sha256": "3bfd68fdf8e7564ea72afbd7b0e060ea61a7e9cda3f7aa5ffa0f0fb53088e68c"
+  },
+  {
+   "path": "assets/stock-restaurant.webp",
+   "bytes": 49930,
+   "sha256": "6fb00bb6a5e7a47b3cd846a026e78fadb611036dc40d7ba624d10fa085de8637"
+  },
+  {
+   "path": "assets/stock-villa.webp",
+   "bytes": 55414,
+   "sha256": "61768651f479376d8510208d04f27e00987fdd831eb80c4e75fb52de5affbd26"
+  },
+  {
+   "path": "assets/track.js",
+   "bytes": 552,
+   "sha256": "78b9a394ca6607f983e0956e707880dd4cc671ad6eedec328635ce3846a7d117"
+  },
+  {
+   "path": "cookie-policy/index.html",
+   "bytes": 18100,
+   "sha256": "7fc3359009f4b4be33d275a13c1e06a57aeca3411b2c704379d47e8cfb871084"
+  },
+  {
+   "path": "dubai-authority-approvals/index.html",
+   "bytes": 39366,
+   "sha256": "509c4e54c768bd3524b896e7093a5f1d7502f8cb61c331befbd3d80c875aad7c"
+  },
+  {
+   "path": "guides/dewa-load-increase/index.html",
+   "bytes": 36402,
+   "sha256": "9a692563f8a7b9dac4802e27e33063de35270a88d9a570bccfd0de2248dfdf45"
+  },
+  {
+   "path": "guides/dewa-new-separate-meter/index.html",
+   "bytes": 33540,
+   "sha256": "4917c1ce3fca75fd7acc21907f9450edc2df4b143d2e71a2aaa51c386e4cea69"
+  },
+  {
+   "path": "guides/dubai-approvals-statistics-timelines/index.html",
+   "bytes": 31307,
+   "sha256": "5bdfdb0210758c3b78377e9c202ba3c065b9097af634f897b9d311e1f3d972f4"
+  },
+  {
+   "path": "guides/dubai-municipality-dda-trakhees/index.html",
+   "bytes": 33752,
+   "sha256": "8b5b5ea082a5410b19d5d9f709c14cb56fe49f24f7084c3c3d6da54d0e7bba54"
+  },
+  {
+   "path": "guides/etisalat-du-noc-dubai/index.html",
+   "bytes": 36919,
+   "sha256": "36397b300b7cac33bae27d0cfb2767abd4707eb8b8c85c04037ecd4e7e6b1979"
+  },
+  {
+   "path": "guides/ev-charger-rented-villa-apartment-dubai/index.html",
+   "bytes": 37818,
+   "sha256": "422559eea9ba54c83f9ae4db6986b7142ff5f977fbe231196df7b12f38258ea8"
+  },
+  {
+   "path": "guides/fire-alarm-approval-fit-out-dubai/index.html",
+   "bytes": 35185,
+   "sha256": "6742bdf30376392008207979e80daecefe471d8c2bfbdd16d1b761eeb7857f2e"
+  },
+  {
+   "path": "guides/fit-out-approval-timeline-dubai/index.html",
+   "bytes": 36153,
+   "sha256": "e31ca0f573c89e5ac703ace8a1a093a223090ee182e914258a02dd05d7d1b8a3"
+  },
+  {
+   "path": "guides/index.html",
+   "bytes": 27548,
+   "sha256": "ea8f5a4c3340b1400173af30609134827ebf9d9fd1a715018622e4b756387e06"
+  },
+  {
+   "path": "guides/rta-noc-dubai/index.html",
+   "bytes": 39910,
+   "sha256": "acc8b25469dc0aeba2401fa262ce201f5493f058b9e5b87dee6de1ef1f983ca9"
+  },
+  {
+   "path": "guides/what-is-dewa-approval/index.html",
+   "bytes": 36551,
+   "sha256": "5eaa2dad571bb1a254514e3e0dfe0ef1258c6bb98ed51a6a1308199085062c58"
+  },
+  {
+   "path": "index.html",
+   "bytes": 112736,
+   "sha256": "54ff9197278982e320b3703bd8e5761893052a9734960bc0e00c77dca9310ae1"
+  },
+  {
+   "path": "llms.txt",
+   "bytes": 4147,
+   "sha256": "09c40f9123edf1e4243f5b46d0e267540c9af9f8afb8a8a6abdceaff0cf6bb53"
+  },
+  {
+   "path": "offers/index.html",
+   "bytes": 230487,
+   "sha256": "590b5c0e30675a6a27257fd9cd09be2bcca92edd51972186ea4ab532dab5c0ec"
+  },
+  {
+   "path": "privacy-policy/index.html",
+   "bytes": 19695,
+   "sha256": "f49e589b30efb364895f06b4039c2b4005f953d4a92507e652a816ce1e8fd4dc"
+  },
+  {
+   "path": "robots.txt",
+   "bytes": 76,
+   "sha256": "69f7565d67b858c09ffff50fe460f472e52b8a05e9b8e11454826828fe429525"
+  },
+  {
+   "path": "services/dda-trakhees-approval/index.html",
+   "bytes": 28072,
+   "sha256": "f4aad261f1e630a087df30847facec775e23531a0917795c621e94ae8bcd432c"
+  },
+  {
+   "path": "services/dewa-additional-load-power-upgrade/index.html",
+   "bytes": 85144,
+   "sha256": "ff3b4d568c89a7864e8ca09e5d13c826f5cbd8e3e3a35300a2149ba73bb96d40"
+  },
+  {
+   "path": "services/dewa-approval-services/index.html",
+   "bytes": 65136,
+   "sha256": "ae312ea176121255c7070777c6f381542bc8c351da453fbe1f40b12e21213955"
+  },
+  {
+   "path": "services/dewa-meter-fit-out-approval/index.html",
+   "bytes": 66287,
+   "sha256": "e3436a2b7e49f96c4c929aef2cfadefdb5a35fa4fe8e65c1a5df7152a2931d31"
+  },
+  {
+   "path": "services/dubai-civil-defence-approval/index.html",
+   "bytes": 78418,
+   "sha256": "fcd544ac2e0ae47492b4fce9c9f6749c68547d4a86bc133b44534570e00f19c5"
+  },
+  {
+   "path": "services/dubai-municipality-approval/index.html",
+   "bytes": 27697,
+   "sha256": "8c9fed5fd4272a9cd7404db202d93b9f25201c6cacf0d0862096c0d9603f6307"
+  },
+  {
+   "path": "services/electrical-drawings-load-schedules/index.html",
+   "bytes": 77038,
+   "sha256": "f59676bfddeb18e6d4bf78691a217d9d9ac566a8621e8d46dad46894809f41c6"
+  },
+  {
+   "path": "services/ev-charger-approval-installation/index.html",
+   "bytes": 57484,
+   "sha256": "60deaecd9f34536c69adb08faf6143178009194570487cdba76700fdfeea9189"
+  },
+  {
+   "path": "services/index.html",
+   "bytes": 25897,
+   "sha256": "3c085a1896923de70898bdd79e25f7edd7eb5a75cf71c8369b731ffd25d7d7d8"
+  },
+  {
+   "path": "services/jafza-electrical-approval/index.html",
+   "bytes": 28686,
+   "sha256": "12cdde285562b2120c4f8c03780216ed625286e8e272caed847f311ddd76603c"
+  },
+  {
+   "path": "services/mep-consultancy-electrical-contracting/index.html",
+   "bytes": 46747,
+   "sha256": "d8de8367af78f219189c9c220a90ebee81fc436c0e804026fa23cf111ee965f6"
+  },
+  {
+   "path": "services/rta-approval-noc/index.html",
+   "bytes": 30256,
+   "sha256": "1d7fcceaf71704cb934abe5ac801ad64d641ff7f57a0c833417cc15ac89e4a7d"
+  },
+  {
+   "path": "site.webmanifest",
+   "bytes": 628,
+   "sha256": "e3fb027bd3b73328989fc37bfe7cb0579859d1b2a250a4edccc2c07677a6487c"
+  },
+  {
+   "path": "sitemap.xml",
+   "bytes": 3419,
+   "sha256": "0b0219ac9ed89eba1f96d8d756e33c20e1908e602f24ef0ed6831ffc49cf8e9b"
+  },
+  {
+   "path": "terms/index.html",
+   "bytes": 18509,
+   "sha256": "a4b7037af2c011a15122730255f0ce95977da0f1bb0defb95d4eedc2ba51c102"
+  }
+ ]
+}
